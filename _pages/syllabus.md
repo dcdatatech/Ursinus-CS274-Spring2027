@@ -9,7 +9,7 @@ info:
   - section: "A"
   course_title: "Computer Architecture"
   credit_hours: "4 Semester Hours"
-  course_homepage: "https://www.billmongan.com/Ursinus-CS274-Spring2025/"
+  course_homepage: "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/"
   class_notebook: https://ursinuscollege365-my.sharepoint.com/personal/wmongan_ursinus_edu/Documents/Class%20Notebooks/CS274%20Spring%202025
   teamshelproom: https://teams.microsoft.com/l/channel/19%3AYMywmkt9yNYVBXxiMLa35Nh2hrBWQvCmek66CBdNlJA1%40thread.tacv2/?groupId=43517804-3739-4e1a-8c36-2a4e60bad2a9&tenantId=921f1c03-8689-4e60-a722-f5ea581e00fe
   ical: files/CS274.ics
@@ -652,66 +652,66 @@ university:
   academicyear: "2026-27"
   fall:
   - kname: "Add Deadline"
-    kdate: "2024/09/6"
+    kdate: "2026/09/2"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2024/10/11"
+    kdate: "2026/10/9"
     kdisplay: false
   - kname: "Drop with a W Deadline"
-    kdate: "2024/11/19"
+    kdate: "2026/11/17"
     kdisplay: true      
   - kname: "Reading Day"
-    kdate: "2024/12/10"
+    kdate: "2026/12/9"
     kdisplay: true
   - kname: "Finals Week Begins"
-    kdate: "2024/12/11"
+    kdate: "2026/12/10"
     kdisplay: false
   - kname: "Finals Week Ends"
-    kdate: "2024/12/17"
+    kdate: "2026/12/16"
     kdisplay: false
   spring:
   - kname: "Add Deadline"
-    kdate: "2025/02/4"
+    kdate: "2027/01/27"
     kdisplay: true
   - kname: "Mid Semester Grades Posted"
-    kdate: "2025/03/7"
+    kdate: "2027/03/5"
     kdisplay: false
   - kname: "Drop with a W Deadline"
-    kdate: "2025/04/18"
+    kdate: "2027/04/20"
     kdisplay: true    
   - kname: "CoSA"
-    kdate: "2025/04/23"
+    kdate: "2027/04/27"
     kdisplay: true   
   - kname: "Reading Day"
-    kdate: "2025/05/8"
+    kdate: "2027/05/12"
     kdisplay: false
   - kname: "Finals Week Begins"
-    kdate: "2025/05/09"
+    kdate: "2027/05/13"
     kdisplay: false
   - kname: "Finals Week Ends"
-    kdate: "2025/05/15"
+    kdate: "2027/05/19"
     kdisplay: false    
   - kname: "Baccalaureate"
-    kdate: "2025/05/16"
+    kdate: "2027/05/20"
     kdisplay: false
   - kname: "Commencement"
-    kdate: "2025/05/17"
+    kdate: "2027/05/21"
     kdisplay: false    
   fallholidays:
-  - date: "2024/10/14"
-  - date: "2024/10/15"
-  - date: "2024/10/16"
-  - date: "2024/11/27"
-  - date: "2024/11/28"
-  - date: "2024/11/29" 
+  - date: "2026/10/14"
+  - date: "2026/10/15"
+  - date: "2026/10/16"
+  - date: "2026/11/27"
+  - date: "2026/11/28"
+  - date: "2026/11/29" 
   springholidays:
-  - date: "2025/01/20"  
-  - date: "2025/01/21"
-  - date: "2025/03/10"  
-  - date: "2025/03/11"
-  - date: "2025/03/12" 
-  - date: "2025/03/13"
-  - date: "2025/03/14"  
+  - date: "2027/01/20"  
+  - date: "2027/01/21"
+  - date: "2027/03/10"  
+  - date: "2027/03/11"
+  - date: "2027/03/12" 
+  - date: "2027/03/13"
+  - date: "2027/03/14"  
   
 ---
 
