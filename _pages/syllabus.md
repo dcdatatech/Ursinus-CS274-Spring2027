@@ -169,7 +169,7 @@ letter_grades:
 
 schedule:
   - week: "0"
-    date: "1"
+    date: "0"
     title: |
       Course Overview (lecture)
       <br>
@@ -199,7 +199,7 @@ schedule:
         submission_types: "written"
 
   - week: "0"
-    date: "2"
+    date: "1"
     title: "Number Systems"
     link: "./Activities/NumberSystems"
 
