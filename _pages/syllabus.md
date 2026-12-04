@@ -197,24 +197,25 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+
   - week: "0"
-    date: "3"
+    date: "2"
     title: "Number Systems"
     link: "./Activities/NumberSystems"
+
     readings:
       - rtitle: "COD Chapter 2.4, 2.9"
         rlink: false
-  - week: "1"
-    date: "0"
-    title: "Number Systems"
-    readings:
+
       - rtitle: "SCRAM: The New Turing Omnibus"
-        rlink: "https://www.cs.jhu.edu/~phi/csf/scram/dewdney-omnibus-scram.pdf" 
+        rlink: "https://www.cs.jhu.edu/~phi/csf/scram/dewdney-omnibus-scram.pdf"
+
     deliverables:
       - dtitle: "Programming Assignment: Warmup Due"
         dlink: "./Assignments/Warmup"
         points: 10
         submission_types: "noupload"
+        
   - week: "1"
     date: "1"
     title: "Lab: Number Systems"
