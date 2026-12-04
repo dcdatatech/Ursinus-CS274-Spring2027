@@ -170,8 +170,7 @@ letter_grades:
 schedule:
   - week: "0"
     date: "1"
-    title: "Course Overview"
-    link: "https://www.billmongan.com/Ursinus-CS274-Overview"
+    title: "Course Overview (lecture)"
     readings:
       - rtitle: "Why the First Computers were Made out of Light Bulbs"
         rlink: "https://www.youtube.com/watch?v=FU_YFpfDqqA"
