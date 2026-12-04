@@ -170,29 +170,33 @@ letter_grades:
 schedule:
   - week: "0"
     date: "1"
-    title: "Course Overview (lecture)"
+    title: |
+      Course Overview (lecture)
+      <br>
+      From Circuits to Systems: the 555 Timer
+
+    link: "./Activities/Circuits"
+
     readings:
       - rtitle: "Why the First Computers were Made out of Light Bulbs"
         rlink: "https://www.youtube.com/watch?v=FU_YFpfDqqA"
+
+      - rtitle: "COD Chapter 1"
+        rlink: false
+
+      - rtitle: "Astable 555 Timer by Ben Eater"
+        rlink: "https://www.youtube.com/watch?v=kRlSFm519Bo"
+
     deliverables:
       - dtitle: "Programming Assignment: Warmup Handed Out"
         dlink: "./Assignments/Warmup"
         points: 10
         submission_types: "noupload"
-  - week: "0"
-    date: "2"
-    title: "From Circuits to Systems: the 555 Timer"
-    link: "./Activities/Circuits"
-    deliverables:
+
       - dtitle: "Participation: Pre-Assessment Handed Out"
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
-    readings:
-      - rtitle: "COD Chapter 1"
-        rlink: false
-      - rtitle: "Astable 555 Timer by Ben Eater"
-        rlink: "https://www.youtube.com/watch?v=kRlSFm519Bo"
   - week: "0"
     date: "3"
     title: "Number Systems"
