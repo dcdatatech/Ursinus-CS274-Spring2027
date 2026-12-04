@@ -38,15 +38,7 @@ info:
     isU: false
   class_meets_locations:
   - section:
-    - day: "M"
-      starttime: "9:00 AM"
-      endtime: "9:50 AM"
-      place: "PFA 107"
     - day: "T"
-      starttime: "9:00 AM"
-      endtime: "9:50 AM"
-      place: "PFA 107"
-    - day: "W"
       starttime: "9:00 AM"
       endtime: "9:50 AM"
       place: "PFA 107"
@@ -54,10 +46,6 @@ info:
       starttime: "9:00 AM"
       endtime: "9:50 AM"
       place: "PFA 107"      
-    - day: "F"
-      starttime: "9:00 AM"
-      endtime: "9:50 AM"
-      place: "PFA 107"
   midtermexam: 
     - mdate: "TBD"
       mstarttime: "TBD"
@@ -90,13 +78,10 @@ info:
     </div>
     
 instructors:
-- name: William Mongan
-  title: Professor
-  email: wmongan@ursinus.edu
-  phone: "610-409-3410"
+- name: Diego Campos
+  title: Adjunct Professor
+  email: dcampos@ursinus.edu
   office: "Pfahler Hall 101L"
-  webpage_url: "http://www.billmongan.com"
-  picture: https://www.billmongan.com/images/profile.png
   officehours:
   - day: "M"
     starttime: "11:00 AM"
@@ -665,7 +650,7 @@ schedule:
           
 university:
   semester: "Spring"
-  academicyear: "2024-25"
+  academicyear: "2026-27"
   fall:
   - kname: "Add Deadline"
     kdate: "2024/09/6"
