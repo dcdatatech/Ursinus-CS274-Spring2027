@@ -171,7 +171,7 @@ letter_grades:
 
 schedule:
   - week: "0"
-    date: "2"
+    date: "0"
     title: |
       Course Overview (lecture)
       <br>
@@ -194,7 +194,7 @@ schedule:
         points: 10
         submission_types: "written"
   - week: "0"
-    date: "4"
+    date: "1"
     title: |
       Number Systems
       <br>
@@ -216,7 +216,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-numbersystems.md"
   - week: "1"
-    date: "2"
+    date: "0"
     title: "The MIPS Assembly Language and Instructions"
     link: "./Activities/MIPSInstructions"
     deliverables:
@@ -228,7 +228,7 @@ schedule:
       - rtitle: "COD Chapter 2.1-2.3"
         rlink: false
   - week: "1"
-    date: "4"
+    date: "1"
     title: "The MIPS Assembly Language and Instructions"
     deliverables:
       - dtitle: "Programming Assignment: Number System Conversions Handed Out"
@@ -638,7 +638,6 @@ schedule:
         dlink: "./Assignments/SingleCycle"
         points: 100
         rubricpath: "_pages/Assignments/assignment-singlecycle.md"
-
 university:
   semester: "Spring"
   academicyear: "2026-27"
