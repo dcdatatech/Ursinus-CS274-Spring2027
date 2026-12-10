@@ -17,7 +17,7 @@ info:
   course_start_date: "2027/01/19"
   course_end_date: "2027/05/11"
   course_description: "Hierarchical structure of computer architecture, number systems, arithmetic operations, codes, switching algebra, logic gates, assembly language programming. Prerequisite: CS-174. Offered in the spring semester. Three hours of lecture and one hour of laboratory per week. Four semester hours."
-  welcome_message: "*Welcome to CS274!*"
+  welcome_message: "Welcome to CS274!"
   questions: |
     Specifically, we will collectively consider questions like:
     <ul>
