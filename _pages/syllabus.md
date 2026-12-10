@@ -36,17 +36,18 @@ info:
     isF: false
     isS: false
     isU: false
+  course_sections:
+    - section: "A"
   class_meets_locations:
-    - section: "A"
-      day: "T"
-      starttime: "9:00 AM"
-      endtime: "9:50 AM"
-      place: "PFA 107"
-    - section: "A"
-      day: "R"
-      starttime: "9:00 AM"
-      endtime: "9:50 AM"
-      place: "PFA 107"
+    - section:
+      - day: "T"
+        starttime: "9:00 AM"
+        endtime: "9:50 AM"
+        place: "PFA 107"
+      - day: "R"
+        starttime: "9:00 AM"
+        endtime: "9:50 AM"
+        place: "PFA 107"
   midtermexam:
     - mdate: "TBD"
       mstarttime: "TBD"
