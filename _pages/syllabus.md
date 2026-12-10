@@ -42,6 +42,10 @@ info:
           starttime: "9:00 AM"
           endtime: "9:50 AM"
           place: "PFA 107"
+        - day: "T"
+          starttime: "9:00 AM"
+          endtime: "9:50 AM"
+          place: "PFA 107"
         - day: "W"
           starttime: "9:00 AM"
           endtime: "9:50 AM"
@@ -207,7 +211,7 @@ schedule:
         submission_types: "written"
 
   - week: "0"
-    date: "5"
+    date: "4"
     title: |
       Number Systems
       <br>
@@ -246,7 +250,7 @@ schedule:
       - rtitle: "COD Chapter 2.1-2.3"
         rlink: false
   - week: "1"
-    date: "3"
+    date: "4"
     title: "The MIPS Assembly Language and Instructions"
     deliverables:
       - dtitle: "Programming Assignment: Number System Conversions Handed Out"
