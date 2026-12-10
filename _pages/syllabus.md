@@ -186,25 +186,19 @@ schedule:
       Course Overview (lecture)
       <br>
       From Circuits to Systems: the 555 Timer
-
     link: "./Activities/Circuits"
-
     readings:
       - rtitle: "Why the First Computers were Made out of Light Bulbs"
         rlink: "https://www.youtube.com/watch?v=FU_YFpfDqqA"
-
       - rtitle: "COD Chapter 1"
         rlink: false
-
       - rtitle: "Astable 555 Timer by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=kRlSFm519Bo"
-
     deliverables:
       - dtitle: "Programming Assignment: Warmup Handed Out"
         dlink: "./Assignments/Warmup"
         points: 10
         submission_types: "noupload"
-
       - dtitle: "Participation: Pre-Assessment Handed Out"
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
