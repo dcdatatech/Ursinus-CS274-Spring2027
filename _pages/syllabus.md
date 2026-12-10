@@ -199,7 +199,7 @@ schedule:
         submission_types: "written"
 
   - week: "0"
-    date: "1"
+    date: "3"
     title: "Number Systems"
     link: "./Activities/NumberSystems"
 
