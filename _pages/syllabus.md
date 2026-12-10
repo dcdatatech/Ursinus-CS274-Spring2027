@@ -199,7 +199,7 @@ schedule:
         submission_types: "written"
 
   - week: "0"
-    date: "4"
+    date: "5"
     title: |
       Number Systems
       <br>
