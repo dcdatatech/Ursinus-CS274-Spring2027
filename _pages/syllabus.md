@@ -199,7 +199,7 @@ schedule:
         submission_types: "written"
 
   - week: "0"
-    date: "3"
+    date: "2"
     title: "Number Systems"
     link: "./Activities/NumberSystems"
 
@@ -216,8 +216,8 @@ schedule:
         points: 10
         submission_types: "noupload"
 
-  - week: "1"
-    date: "1"
+  - week: "0"
+    date: "4"
     title: "Lab: Number Systems"
     deliverables:
       - dtitle: "Lab: Number Systems Handed Out"
