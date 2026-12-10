@@ -221,9 +221,9 @@ schedule:
         submission_types: "noupload"
 
       - dtitle: "Lab: Number Systems Handed Out"
-      dlink: "./Labs/NumberSystems"
-      points: 100
-      rubricpath: "_pages/Labs/lab-numbersystems.md"
+        dlink: "./Labs/NumberSystems"
+        points: 100
+        rubricpath: "_pages/Labs/lab-numbersystems.md"
      
   - week: "1"
     date: "2"
