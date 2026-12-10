@@ -1,7 +1,7 @@
 {
  "course": "cs274",
- "site": "https://billjr99.github.io/Ursinus-CS274",
- "built": "2026-11-15 00:53",
+ "site": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027",
+ "built": "2026-12-10 03:11",
  "examples": [
   {
    "id": "cs274-activity-datastructures-1",
@@ -9,7 +9,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-datastructures.md",
    "line": 17,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-datastructures",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-datastructures",
    "error": null,
    "steps": 96,
    "modes": [
@@ -23,7 +23,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-datastructures.md",
    "line": 56,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-datastructures",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-datastructures",
    "error": null,
    "steps": 81,
    "modes": [
@@ -37,7 +37,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-datastructures.md",
    "line": 114,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-datastructures",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-datastructures",
    "error": null,
    "steps": 51,
    "modes": [
@@ -51,7 +51,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-machinelanguage.md",
    "line": 278,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-machinelanguage",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-machinelanguage",
    "error": null,
    "steps": 6,
    "modes": [
@@ -65,7 +65,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsconditionals.md",
    "line": 14,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsconditionals",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsconditionals",
    "error": null,
    "steps": 13,
    "modes": [
@@ -79,7 +79,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsinstructions.md",
    "line": 21,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsinstructions",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsinstructions",
    "error": null,
    "steps": 5,
    "modes": [
@@ -93,7 +93,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsinstructions.md",
    "line": 571,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsinstructions",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsinstructions",
    "error": null,
    "steps": 5,
    "modes": [
@@ -107,7 +107,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsiteration.md",
    "line": 14,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsiteration",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsiteration",
    "error": null,
    "steps": 800,
    "modes": [
@@ -121,7 +121,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsprocedures.md",
    "line": 16,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsprocedures",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsprocedures",
    "error": null,
    "steps": 19,
    "modes": [
@@ -135,7 +135,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-mipsprocedures.md",
    "line": 73,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-mipsprocedures",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-mipsprocedures",
    "error": null,
    "steps": 8,
    "modes": [
@@ -149,7 +149,7 @@
    "lang": "mips",
    "page": "_pages/Activities/activity-virtualmemory3.md",
    "line": 28,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-virtualmemory3",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-virtualmemory3",
    "error": null,
    "steps": 14,
    "modes": [
@@ -163,7 +163,7 @@
    "lang": "c",
    "page": "_pages/Activities/activity-virtualmemory5.md",
    "line": 20,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Activities/activity-virtualmemory5",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Activities/activity-virtualmemory5",
    "error": null,
    "steps": 386,
    "modes": [
@@ -177,7 +177,7 @@
    "lang": "c",
    "page": "_pages/Assignments/assignment-cprogrammingpointers.md",
    "line": 73,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Assignments/assignment-cprogrammingpointers",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Assignments/assignment-cprogrammingpointers",
    "error": null,
    "steps": 6,
    "modes": [
@@ -191,7 +191,7 @@
    "lang": "c",
    "page": "_pages/Assignments/assignment-cprogrammingpointers.md",
    "line": 97,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Assignments/assignment-cprogrammingpointers",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Assignments/assignment-cprogrammingpointers",
    "error": null,
    "steps": 7,
    "modes": [
@@ -205,7 +205,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-adderdesign.md",
    "line": 99,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-adderdesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-adderdesign",
    "error": null,
    "steps": 0,
    "modes": [
@@ -219,7 +219,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-adderdesign.md",
    "line": 123,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-adderdesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-adderdesign",
    "error": null,
    "steps": 6,
    "modes": [
@@ -233,7 +233,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-adderdesign.md",
    "line": 355,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-adderdesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-adderdesign",
    "error": null,
    "steps": 0,
    "modes": [
@@ -247,7 +247,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-adderdesign.md",
    "line": 403,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-adderdesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-adderdesign",
    "error": null,
    "steps": 12,
    "modes": [
@@ -261,7 +261,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-aludesign.md",
    "line": 61,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-aludesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-aludesign",
    "error": null,
    "steps": 0,
    "modes": [
@@ -275,7 +275,7 @@
    "lang": "vhdl",
    "page": "_pages/Labs/lab-aludesign.md",
    "line": 84,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-aludesign",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-aludesign",
    "error": null,
    "steps": 6,
    "modes": [
@@ -289,7 +289,7 @@
    "lang": "c",
    "page": "_pages/Labs/lab-bitwiselogic.md",
    "line": 52,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-bitwiselogic",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-bitwiselogic",
    "error": null,
    "steps": 552,
    "modes": [
@@ -303,7 +303,7 @@
    "lang": "mips",
    "page": "_pages/Labs/lab-mipsintro.md",
    "line": 80,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-mipsintro",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-mipsintro",
    "error": null,
    "steps": 3,
    "modes": [
@@ -317,7 +317,7 @@
    "lang": "mips",
    "page": "_pages/Labs/lab-mipsintro.md",
    "line": 134,
-   "page_url": "https://billjr99.github.io/Ursinus-CS274/Labs/lab-mipsintro",
+   "page_url": "https://dcdatatech.github.io/Ursinus-CS274-Spring2027/Labs/lab-mipsintro",
    "error": null,
    "steps": 5,
    "modes": [
