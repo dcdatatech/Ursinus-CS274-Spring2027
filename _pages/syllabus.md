@@ -37,12 +37,20 @@ info:
     isS: false
     isU: false
   class_meets_locations:
-    - section:
-        - day: "T"
+     - section:
+        - day: "M"
+          starttime: "9:00 AM"
+          endtime: "9:50 AM"
+          place: "PFA 107"
+        - day: "W"
           starttime: "9:00 AM"
           endtime: "9:50 AM"
           place: "PFA 107"
         - day: "R"
+          starttime: "9:00 AM"
+          endtime: "9:50 AM"
+          place: "PFA 107"      
+        - day: "F"
           starttime: "9:00 AM"
           endtime: "9:50 AM"
           place: "PFA 107"
