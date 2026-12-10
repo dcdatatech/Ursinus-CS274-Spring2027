@@ -200,7 +200,11 @@ schedule:
 
   - week: "0"
     date: "2"
-    title: "Number Systems"
+    title: |
+      Number Systems
+      <br>
+      Lab: Number Systems
+    
     link: "./Activities/NumberSystems"
 
     readings:
@@ -216,14 +220,11 @@ schedule:
         points: 10
         submission_types: "noupload"
 
-  - week: "0"
-    date: "4"
-    title: "Lab: Number Systems"
-    deliverables:
       - dtitle: "Lab: Number Systems Handed Out"
-        dlink: "./Labs/NumberSystems"
-        points: 100
-        rubricpath: "_pages/Labs/lab-numbersystems.md"
+      dlink: "./Labs/NumberSystems"
+      points: 100
+      rubricpath: "_pages/Labs/lab-numbersystems.md"
+     
   - week: "1"
     date: "2"
     title: "The MIPS Assembly Language and Instructions"
