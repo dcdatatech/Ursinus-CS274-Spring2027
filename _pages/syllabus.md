@@ -203,23 +203,18 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
-
   - week: "0"
     date: "4"
     title: |
       Number Systems
       <br>
       Lab: Number Systems
-    
     link: "./Activities/NumberSystems"
-
     readings:
       - rtitle: "COD Chapter 2.4, 2.9"
         rlink: false
-
       - rtitle: "SCRAM: The New Turing Omnibus"
         rlink: "https://www.cs.jhu.edu/~phi/csf/scram/dewdney-omnibus-scram.pdf"
-
     deliverables:
       - dtitle: "Programming Assignment: Warmup Due"
         dlink: "./Assignments/Warmup"
@@ -230,7 +225,6 @@ schedule:
         dlink: "./Labs/NumberSystems"
         points: 100
         rubricpath: "_pages/Labs/lab-numbersystems.md"
-     
   - week: "1"
     date: "2"
     title: "The MIPS Assembly Language and Instructions"
