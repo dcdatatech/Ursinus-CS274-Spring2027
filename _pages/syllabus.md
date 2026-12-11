@@ -14,7 +14,7 @@ info:
   teamshelproom: https://teams.microsoft.com/l/channel/19%3AYMywmkt9yNYVBXxiMLa35Nh2hrBWQvCmek66CBdNlJA1%40thread.tacv2/?groupId=43517804-3739-4e1a-8c36-2a4e60bad2a9&tenantId=921f1c03-8689-4e60-a722-f5ea581e00fe
   ical: files/CS274.ics
   course_prerequisites: "CS174"
-  course_start_date: "2027/01/19"
+  course_start_date: "2027/01/18"
   course_end_date: "2027/05/11"
   course_description: "Hierarchical structure of computer architecture, number systems, arithmetic operations, codes, switching algebra, logic gates, assembly language programming. Prerequisite: CS-174. Offered in the spring semester. Three hours of lecture and one hour of laboratory per week. Four semester hours."
   welcome_message: "Welcome to CS274!"
@@ -171,7 +171,7 @@ letter_grades:
 
 schedule:
   - week: "0"
-    date: "1"
+    date: "0"
     title: |
       Course Overview (lecture)
       <br>
@@ -194,7 +194,7 @@ schedule:
         points: 10
         submission_types: "written"
   - week: "0"
-    date: "3"
+    date: "1"
     title: |
       Number Systems
       <br>
