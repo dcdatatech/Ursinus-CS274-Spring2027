@@ -173,10 +173,10 @@ schedule:
   - week: "0"
     date: "0"
     title: |
-      Course Overview (lecture)
+      <a href="../Ursinus-CS274-Overview">Course Overview (lecture)</a>
       <br>
-      From Circuits to Systems: the 555 Timer
-    link: "./Activities/Circuits"
+      <a href="./Activities/Circuits">From Circuits to Systems: the 555 Timer</a>
+
     readings:
       - rtitle: "Why the First Computers were Made out of Light Bulbs"
         rlink: "https://www.youtube.com/watch?v=FU_YFpfDqqA"
@@ -193,6 +193,26 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+  - week: "0"
+    date: "1"
+    title: |
+      Number Systems
+    link: "./Activities/NumberSystems"
+    readings:
+      - rtitle: "COD Chapter 2.4, 2.9"
+        rlink: false
+      - rtitle: "SCRAM: The New Turing Omnibus"
+        rlink: "https://www.cs.jhu.edu/~phi/csf/scram/dewdney-omnibus-scram.pdf"
+    deliverables:
+      - dtitle: "Programming Assignment: Warmup Due"
+        dlink: "./Assignments/Warmup"
+        points: 10
+        submission_types: "noupload"
+
+      - dtitle: "Lab: Number Systems Handed Out"
+        dlink: "./Labs/NumberSystems"
+        points: 100
+        rubricpath: "_pages/Labs/lab-numbersystems.md"
   - week: "0"
     date: "1"
     title: |
