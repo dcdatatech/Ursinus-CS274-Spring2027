@@ -196,7 +196,7 @@ schedule:
         submission_types: "written"
   # Tuesday, 2027-01-19 | meeting 1 of 28
   - week: "0"
-    date: "0"
+    date: "1"
     title: |
       <a href="./Activities/NumberSystems">Number Systems</a>
       <br>
@@ -212,8 +212,8 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-numbersystems.md"
   # Thursday, 2027-01-21 | meeting 2 of 28
-  - week: "0"
-    date: "1"
+  - week: "1"
+    date: "0"
     title: "The MIPS Assembly Language and Instructions"
     link: "./Activities/MIPSInstructions"
     deliverables:
@@ -229,7 +229,7 @@ schedule:
       - rtitle: "COD Chapter 2.1-2.3"
         rlink: false
   # Thursday, 2027-01-21 | meeting 2 of 28
-  - week: "0"
+  - week: "1"
     date: "1"
     title: "The MIPS Assembly Language and Instructions"
     deliverables:
@@ -242,7 +242,7 @@ schedule:
         points: 10
         submission_types: "written"
   # Tuesday, 2027-01-26 | meeting 3 of 28
-  - week: "1"
+  - week: "2"
     date: "0"
     title: "From MIPS to Machine Language"
     link: "./Activities/MachineLanguage"
@@ -261,7 +261,7 @@ schedule:
       - rtitle: "Hello World from Scratch on a 6502 by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=LnzuMJLZRdU&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=1"
   # Thursday, 2027-01-28 | meeting 4 of 28
-  - week: "1"
+  - week: "2"
     date: "1"
     title: "Lab: Introduction to MIPS Programming"
     deliverables:
