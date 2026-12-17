@@ -270,7 +270,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-mipsintro.md"
   # Thursday, 2027-01-28 | meeting 4 of 28
-  - week: "1"
+  - week: "2"
     date: "1"
     title: "MIPS Conditionals"
     link: "./Activities/MIPSConditionals"
@@ -278,14 +278,14 @@ schedule:
       - rtitle: "COD Chapter 2.7"
         rlink: false
   # Tuesday, 2027-02-02 | meeting 5 of 28
-  - week: "2"
+  - week: "3"
     date: "0"
     title: "MIPS Conditionals"
     readings:
       - rtitle: "How CPUs Read Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=yl8vPW5hydQ&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=2"
   # Thursday, 2027-02-04 | meeting 6 of 28
-  - week: "2"
+  - week: "3"
     date: "1"
     title: "Lab: Bitwise Logical Operators"
     deliverables:
@@ -298,7 +298,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-bitwiselogic.md"
   # Thursday, 2027-02-04 | meeting 6 of 28
-  - week: "2"
+  - week: "3"
     date: "1"
     title: "MIPS Iteration"
     link: "./Activities/MIPSIteration"
@@ -308,7 +308,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Assignments/assignment-numbersystemconversion.md"
   # Tuesday, 2027-02-09 | meeting 7 of 28
-  - week: "3"
+  - week: "4"
     date: "0"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
@@ -318,7 +318,7 @@ schedule:
       - rtitle: "Assembly Language to Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=oO8_2JJV0B4&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=3"
   # Thursday, 2027-02-11 | meeting 8 of 28
-  - week: "3"
+  - week: "4"
     date: "1"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
@@ -328,7 +328,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Assignments/assignment-mipsprogramming.md"
   # Thursday, 2027-02-11 | meeting 8 of 28
-  - week: "3"
+  - week: "4"
     date: "1"
     title: "Lab: Implementing if Statements in MIPS Assembly"
     deliverables:
@@ -341,7 +341,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-mipsconditionals.md"
   # Tuesday, 2027-02-16 | meeting 9 of 28
-  - week: "4"
+  - week: "5"
     date: "0"
     title: "From MIPS to Machine Language: Branches and Jumps"
     link: "./Activities/MachineLanguage"
@@ -351,7 +351,7 @@ schedule:
         points: 10
         submission_types: "written"
   # Thursday, 2027-02-18 | meeting 10 of 28
-  - week: "4"
+  - week: "5"
     date: "1"
     title: "The Stack"
     link: "./Activities/Stack"
@@ -361,7 +361,7 @@ schedule:
         points: 10
         submission_types: "written"
   # Thursday, 2027-02-18 | meeting 10 of 28
-  - week: "4"
+  - week: "5"
     date: "1"
     title: "Data Structures"
     link: "./Activities/DataStructures"
@@ -378,7 +378,7 @@ schedule:
       - rtitle: "Controlling an LCD Screen by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=FY3zTUaykVo&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=4"
   # Tuesday, 2027-02-23 | meeting 11 of 28
-  - week: "5"
+  - week: "6"
     date: "0"
     title: "Lab: Implementing loops in MIPS Assembly"
     deliverables:
@@ -387,7 +387,7 @@ schedule:
         points: 100
         rubricpath: "_pages/Labs/lab-mipsiteration.md"
   # Thursday, 2027-02-25 | meeting 12 of 28
-  - week: "5"
+  - week: "6"
     date: "1"
     title: "Data Structures"
     deliverables:
@@ -400,7 +400,7 @@ schedule:
         points: 10
         submission_types: "written"
   # Thursday, 2027-02-25 | meeting 12 of 28
-  - week: "5"
+  - week: "6"
     date: "1"
     title: "Computer Arithmetic: Addition and Subtraction"
     link: "./Activities/ComputerArithmeticAddSubtract"
@@ -408,7 +408,7 @@ schedule:
       - rtitle: "COD Chapter 3.1-3.2"
         rlink: false
   # Tuesday, 2027-03-02 | meeting 13 of 28
-  - week: "6"
+  - week: "7"
     date: "0"
     title: "Recursion in MIPS"
     link: "./Activities/MIPSRecursion"
@@ -418,14 +418,14 @@ schedule:
         points: 100
         submission_types: "written"
   # Thursday, 2027-03-04 | meeting 14 of 28
-  - week: "6"
+  - week: "7"
     date: "1"
     title: "Computer Arithmetic: Addition and Subtraction"
     readings:
       - rtitle: "What is a Stack by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=xBjQVxVxOxc&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=5"
   # Thursday, 2027-03-04 | meeting 14 of 28
-  - week: "6"
+  - week: "7"
     date: "1"
     title: "Computer Arithmetic: Addition and Subtraction Logic Gates"
     link: "./Activities/ComputerArithmeticAddSubtractLogicGates"
