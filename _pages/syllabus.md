@@ -170,6 +170,7 @@ letter_grades:
     range: "0-59.49"
 
 schedule:
+  # Tuesday, 2027-01-19 | meeting 1 of 28
   - week: "0"
     date: "0"
     title: |
@@ -193,8 +194,9 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+  # Tuesday, 2027-01-19 | meeting 1 of 28
   - week: "0"
-    date: "1"
+    date: "0"
     title: |
       <a href="./Activities/NumberSystems">Number Systems</a>
       <br>
@@ -209,8 +211,9 @@ schedule:
         dlink: "./Labs/NumberSystems"
         points: 100
         rubricpath: "_pages/Labs/lab-numbersystems.md"
-  - week: "1"
-    date: "0"
+  # Thursday, 2027-01-21 | meeting 2 of 28
+  - week: "0"
+    date: "1"
     title: "The MIPS Assembly Language and Instructions"
     link: "./Activities/MIPSInstructions"
     deliverables:
@@ -225,7 +228,8 @@ schedule:
     readings:
       - rtitle: "COD Chapter 2.1-2.3"
         rlink: false
-  - week: "1"
+  # Thursday, 2027-01-21 | meeting 2 of 28
+  - week: "0"
     date: "1"
     title: "The MIPS Assembly Language and Instructions"
     deliverables:
@@ -237,7 +241,8 @@ schedule:
         dlink: "./Activities/NumberSystems"
         points: 10
         submission_types: "written"
-  - week: "2"
+  # Tuesday, 2027-01-26 | meeting 3 of 28
+  - week: "1"
     date: "0"
     title: "From MIPS to Machine Language"
     link: "./Activities/MachineLanguage"
@@ -255,7 +260,8 @@ schedule:
         rlink: false
       - rtitle: "Hello World from Scratch on a 6502 by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=LnzuMJLZRdU&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=1"
-  - week: "2"
+  # Thursday, 2027-01-28 | meeting 4 of 28
+  - week: "1"
     date: "1"
     title: "Lab: Introduction to MIPS Programming"
     deliverables:
@@ -263,21 +269,24 @@ schedule:
         dlink: "./Labs/MIPSIntro"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsintro.md"
-  - week: "2"
-    date: "2"
+  # Thursday, 2027-01-28 | meeting 4 of 28
+  - week: "1"
+    date: "1"
     title: "MIPS Conditionals"
     link: "./Activities/MIPSConditionals"
     readings:
       - rtitle: "COD Chapter 2.7"
         rlink: false
+  # Tuesday, 2027-02-02 | meeting 5 of 28
   - week: "2"
-    date: "3"
+    date: "0"
     title: "MIPS Conditionals"
     readings:
       - rtitle: "How CPUs Read Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=yl8vPW5hydQ&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=2"
-  - week: "3"
-    date: "0"
+  # Thursday, 2027-02-04 | meeting 6 of 28
+  - week: "2"
+    date: "1"
     title: "Lab: Bitwise Logical Operators"
     deliverables:
       - dtitle: "Lab: Introduction to MIPS Programming Due"
@@ -288,7 +297,8 @@ schedule:
         dlink: "./Labs/BitwiseLogic"
         points: 100
         rubricpath: "_pages/Labs/lab-bitwiselogic.md"
-  - week: "3"
+  # Thursday, 2027-02-04 | meeting 6 of 28
+  - week: "2"
     date: "1"
     title: "MIPS Iteration"
     link: "./Activities/MIPSIteration"
@@ -297,8 +307,9 @@ schedule:
         dlink: "./Assignments/Programming/NumberSystemConversion"
         points: 100
         rubricpath: "_pages/Assignments/assignment-numbersystemconversion.md"
+  # Tuesday, 2027-02-09 | meeting 7 of 28
   - week: "3"
-    date: "2"
+    date: "0"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
     readings:
@@ -306,8 +317,9 @@ schedule:
         rlink: false
       - rtitle: "Assembly Language to Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=oO8_2JJV0B4&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=3"
+  # Thursday, 2027-02-11 | meeting 8 of 28
   - week: "3"
-    date: "3"
+    date: "1"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
     deliverables:
@@ -315,8 +327,9 @@ schedule:
         dlink: "./Assignments/MIPSProgramming"
         points: 100
         rubricpath: "_pages/Assignments/assignment-mipsprogramming.md"
-  - week: "4"
-    date: "0"
+  # Thursday, 2027-02-11 | meeting 8 of 28
+  - week: "3"
+    date: "1"
     title: "Lab: Implementing if Statements in MIPS Assembly"
     deliverables:
       - dtitle: "Lab: Bitwise Logical Operators Due"
@@ -327,8 +340,9 @@ schedule:
         dlink: "./Labs/MIPSConditionals"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsconditionals.md"
+  # Tuesday, 2027-02-16 | meeting 9 of 28
   - week: "4"
-    date: "1"
+    date: "0"
     title: "From MIPS to Machine Language: Branches and Jumps"
     link: "./Activities/MachineLanguage"
     deliverables:
@@ -336,8 +350,9 @@ schedule:
         dlink: "./Activities/MachineLanguage"
         points: 10
         submission_types: "written"
+  # Thursday, 2027-02-18 | meeting 10 of 28
   - week: "4"
-    date: "2"
+    date: "1"
     title: "The Stack"
     link: "./Activities/Stack"
     deliverables:
@@ -345,8 +360,9 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"
+  # Thursday, 2027-02-18 | meeting 10 of 28
   - week: "4"
-    date: "3"
+    date: "1"
     title: "Data Structures"
     link: "./Activities/DataStructures"
     deliverables:
@@ -361,6 +377,7 @@ schedule:
     readings:
       - rtitle: "Controlling an LCD Screen by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=FY3zTUaykVo&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=4"
+  # Tuesday, 2027-02-23 | meeting 11 of 28
   - week: "5"
     date: "0"
     title: "Lab: Implementing loops in MIPS Assembly"
@@ -369,6 +386,7 @@ schedule:
         dlink: "./Labs/MIPSIteration"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsiteration.md"
+  # Thursday, 2027-02-25 | meeting 12 of 28
   - week: "5"
     date: "1"
     title: "Data Structures"
@@ -381,15 +399,17 @@ schedule:
         dlink: "./Activities/MachineLanguage"
         points: 10
         submission_types: "written"
+  # Thursday, 2027-02-25 | meeting 12 of 28
   - week: "5"
-    date: "2"
+    date: "1"
     title: "Computer Arithmetic: Addition and Subtraction"
     link: "./Activities/ComputerArithmeticAddSubtract"
     readings:
       - rtitle: "COD Chapter 3.1-3.2"
         rlink: false
-  - week: "5"
-    date: "3"
+  # Tuesday, 2027-03-02 | meeting 13 of 28
+  - week: "6"
+    date: "0"
     title: "Recursion in MIPS"
     link: "./Activities/MIPSRecursion"
     deliverables:
@@ -397,21 +417,24 @@ schedule:
         dlink: false
         points: 100
         submission_types: "written"
-  - week: "8"
-    date: "0"
+  # Thursday, 2027-03-04 | meeting 14 of 28
+  - week: "6"
+    date: "1"
     title: "Computer Arithmetic: Addition and Subtraction"
     readings:
       - rtitle: "What is a Stack by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=xBjQVxVxOxc&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=5"
-  - week: "8"
+  # Thursday, 2027-03-04 | meeting 14 of 28
+  - week: "6"
     date: "1"
     title: "Computer Arithmetic: Addition and Subtraction Logic Gates"
     link: "./Activities/ComputerArithmeticAddSubtractLogicGates"
     readings:
       - rtitle: "How Computers Add Numbers by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=wvJc9CZcvBc"
-  - week: "8"
-    date: "2"
+  # Tuesday, 2027-03-23 | meeting 15 of 28
+  - week: "9"
+    date: "0"
     title: "Computer Arithmetic: Multiplication and Division"
     link: "./Activities/ComputerArithmeticMultiplyDivide"
     deliverables:
@@ -422,8 +445,9 @@ schedule:
     readings:
       - rtitle: "COD Chapter 3.3-3.4"
         rlink: false
-  - week: "8"
-    date: "3"
+  # Tuesday, 2027-03-23 | meeting 15 of 28
+  - week: "9"
+    date: "0"
     title: "Computer Arithmetic: Multiplication, Division, and Floating Point"
     link: "./Activities/ComputerArithmeticFloatingPoint"
     deliverables:
@@ -438,31 +462,35 @@ schedule:
         rlink: "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html"
       - rtitle: "RAM and Bus Timing by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=i_wrxBdXTgM&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=6"
-  - week: "10"
-    date: "0"
+  # Thursday, 2027-03-25 | meeting 16 of 28
+  - week: "9"
+    date: "1"
     title: "Lab: Procedures and Recursion in MIPS"
     deliverables:
       - dtitle: "Lab: Procedures and Recursion in MIPS Handed Out"
         dlink: "./Labs/MIPSProceduresRecursion"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsproceduresrecursion.md"
+  # Tuesday, 2027-03-30 | meeting 17 of 28
   - week: "10"
-    date: "1"
+    date: "0"
     title: "Computer Arithmetic: Floating Point"
     link: "./Activities/ComputerArithmeticFloatingPoint"
     readings:
       - rtitle: "COD Chapter 3.5"
         rlink: false
+  # Tuesday, 2027-03-30 | meeting 17 of 28
   - week: "10"
-    date: "2"
+    date: "0"
     title: "Lab: Computer Arithmetic"
     deliverables:
       - dtitle: "Lab: Computer Arithmetic Handed Out"
         dlink: "./Labs/ComputerArithmetic"
         points: 100
         rubricpath: "_pages/Labs/lab-computerarithmetic.md"
+  # Thursday, 2027-04-01 | meeting 18 of 28
   - week: "10"
-    date: "3"
+    date: "1"
     title: "MIPS Processor Design: The ALU"
     link: "./Activities/ALU"
     deliverables:
@@ -475,25 +503,29 @@ schedule:
         rlink: "https://www.youtube.com/watch?v=omI0MrTWiMU&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=7"
       - rtitle: "COD Chapter B.5"
         rlink: false
+  # Tuesday, 2027-04-06 | meeting 19 of 28
   - week: "11"
     date: "0"
     title: "MIPS Processor Design: The ALU"
+  # Tuesday, 2027-04-06 | meeting 19 of 28
   - week: "11"
-    date: "1"
+    date: "0"
     title: "MIPS Processor Design: The ALU"
     deliverables:
       - dtitle: "Programming Assignment: Floating Point Bit Fields Handed Out"
         dlink: "./Assignments/FloatingPoint"
         points: 100
         rubricpath: "_pages/Assignments/assignment-floatingpoint.md"
+  # Thursday, 2027-04-08 | meeting 20 of 28
   - week: "11"
-    date: "2"
+    date: "1"
     title: "MIPS Processor Design: The ALU"
     readings:
       - rtitle: "Optional Practice Lab: ALU Design"
         rlink: "./Labs/ALUDesign"
-  - week: "11"
-    date: "3"
+  # Tuesday, 2027-04-13 | meeting 21 of 28
+  - week: "12"
+    date: "0"
     title: "The MIPS Single Cycle Design"
     link: "./Activities/MIPSSingleCycle"
     deliverables:
@@ -506,6 +538,7 @@ schedule:
         rlink: false
       - rtitle: "Computers on a Breadboard by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=fCbAafKLqC8&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=8"
+  # Tuesday, 2027-04-13 | meeting 21 of 28
   - week: "12"
     date: "0"
     title: "Lab: Adder Design"
@@ -514,6 +547,7 @@ schedule:
         dlink: "./Labs/AdderDesign"
         points: 100
         rubricpath: "_pages/Labs/lab-adderdesign.md"
+  # Thursday, 2027-04-15 | meeting 22 of 28
   - week: "12"
     date: "1"
     title: "The MIPS Single Cycle Design"
@@ -522,24 +556,27 @@ schedule:
         dlink: "./Labs/SingleCycle"
         points: 100
         rubricpath: "_pages/Labs/lab-singlecycle.md"
-  - week: "12"
-    date: "2"
+  # Tuesday, 2027-04-20 | meeting 23 of 28
+  - week: "13"
+    date: "0"
     title: "The MIPS Single Cycle Design"
     deliverables:
       - dtitle: "Final Project: Project and Presentation Handed Out"
         dlink: "Projects/Final"
         points: 100
         rubricpath: "_pages/Projects/proj-final.md"
-  - week: "12"
-    date: "3"
+  # Tuesday, 2027-04-20 | meeting 23 of 28
+  - week: "13"
+    date: "0"
     title: "The MIPS Single Cycle Design"
     readings:
       - rtitle: "How Assembly Language Loops Work by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=ZYJIakkcLYw&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=9"
       - rtitle: "COD Chapter 4.5"
         rlink: false
+  # Thursday, 2027-04-22 | meeting 24 of 28
   - week: "13"
-    date: "0"
+    date: "1"
     title: "The MIPS Multicycle Datapath"
     link: "./Activities/MIPSMultiCycle"
     deliverables:
@@ -547,8 +584,9 @@ schedule:
         dlink: "./Assignments/Participation/SingleCycleAssessment"
         points: 10
         submission_types: "written"
-  - week: "13"
-    date: "2"
+  # Thursday, 2027-04-29 | meeting 25 of 28
+  - week: "14"
+    date: "1"
     title: "Lab: 1 Bit ALU"
     deliverables:
       - dtitle: "Lab: Adder Design Due"
@@ -566,8 +604,9 @@ schedule:
     readings:
       - rtitle: "COD Chapter 5.1-5.4"
         rlink: false
-  - week: "13"
-    date: "3"
+  # Thursday, 2027-04-29 | meeting 25 of 28
+  - week: "14"
+    date: "1"
     title: "The Memory Hierarchy: Cache Design"
     link: "./Activities/Cache"
     deliverables:
@@ -579,11 +618,13 @@ schedule:
         dlink: "./Assignments/SingleCycle"
         points: 100
         rubricpath: "_pages/Assignments/assignment-singlecycle.md"
-  - week: "14"
+  # Tuesday, 2027-05-04 | meeting 26 of 28
+  - week: "15"
     date: "0"
     title: "The Memory Hierarchy: Cache Design"
-  - week: "14"
-    date: "2"
+  # Thursday, 2027-05-06 | meeting 27 of 28
+  - week: "15"
+    date: "1"
     title: "Lab: 4 Bit ALU"
     deliverables:
       - dtitle: "Lab: 1 Bit ALU Due"
@@ -594,16 +635,18 @@ schedule:
         dlink: "./Labs/ALU4Bit"
         points: 100
         rubricpath: "_pages/Labs/lab-alu4bit.md"
+  # Thursday, 2027-05-06 | meeting 27 of 28
   - week: "15"
-    date: "0"
+    date: "1"
     title: "Review"
     deliverables:
       - dtitle: "Final Project: Project and Presentation Due"
         dlink: "Projects/Final"
         points: 100
         rubricpath: "_pages/Projects/proj-final.md"
-  - week: "15"
-    date: "1"
+  # Tuesday, 2027-05-11 | meeting 28 of 28
+  - week: "16"
+    date: "0"
     title: "Review"
     deliverables:
       - dtitle: "Lab: 4 Bit ALU Due"
@@ -673,13 +716,19 @@ university:
     - date: "2026/11/28"
     - date: "2026/11/29"
   springholidays:
-    - date: "2027/01/20"
-    - date: "2027/01/21"
+    - date: "2027/03/08"
+    - date: "2027/03/09"
     - date: "2027/03/10"
     - date: "2027/03/11"
     - date: "2027/03/12"
-    - date: "2027/03/13"
-    - date: "2027/03/14"
+    - date: "2027/03/15"
+    - date: "2027/03/16"
+    - date: "2027/03/17"
+    - date: "2027/03/18"
+    - date: "2027/03/19"
+    - date: "2027/03/20"
+    - date: "2027/03/21"
+    - date: "2027/04/27"
 ---
 
 ## Homework
