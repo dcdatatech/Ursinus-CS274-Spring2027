@@ -219,7 +219,6 @@ schedule:
       Number Systems
       <br>
       Lab: Number Systems
-    link: "./Activities/NumberSystems"
     readings:
       - rtitle: "COD Chapter 2.4, 2.9"
         rlink: false
