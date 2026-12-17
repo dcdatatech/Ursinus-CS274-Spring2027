@@ -41,11 +41,11 @@ info:
   class_meets_locations:
     - section:
       - day: "T"
-        starttime: "9:00 AM"
+        starttime: "8:10 AM"
         endtime: "9:50 AM"
         place: "PFA 107"
       - day: "R"
-        starttime: "9:00 AM"
+        starttime: "8:10 AM"
         endtime: "9:50 AM"
         place: "PFA 107"
   midtermexam:
