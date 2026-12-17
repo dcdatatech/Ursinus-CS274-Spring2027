@@ -589,11 +589,8 @@ schedule:
         rlink: false
   - week: "13"
     date: "3"
-    title: "Pipelining the MIPS Datapath"
-    link: "./Activities/MIPSPipeline"
-    readings:
-      - rtitle: "COD Chapter 4.6-4.8"
-        rlink: false
+    title: "The Memory Hierarchy: Cache Design"
+    link: "./Activities/Cache"
     deliverables:
       - dtitle: "Lab: Tracing the Single Cycle Datapath Due"
         dlink: "./Labs/SingleCycle"
@@ -605,10 +602,6 @@ schedule:
         rubricpath: "_pages/Assignments/assignment-singlecycle.md"
   - week: "14"
     date: "0"
-    title: "The Memory Hierarchy: Cache Design"
-    link: "./Activities/Cache"
-  - week: "14"
-    date: "1"
     title: "The Memory Hierarchy: Cache Design"
   - week: "14"
     date: "2"
@@ -622,25 +615,10 @@ schedule:
         dlink: "./Labs/ALU4Bit"
         points: 100
         rubricpath: "_pages/Labs/lab-alu4bit.md"
-  - week: "14"
-    date: "3"
-    title: "MIPS Pipeline Hazards"
-    link: "./Activities/MIPSPipelineHazards"
-    readings:
-      - rtitle: "COD Chapter 4.9"
-        rlink: false
   - week: "15"
     date: "0"
-    title: "The Memory Hierarchy: Virtual Memory"
-    link: "./Activities/VirtualMemory"
-    readings:
-      - rtitle: "COD Chapter 5.7"
-        rlink: false
+    title: "Review"
     deliverables:
-      - dtitle: "In-Class Assessment: Pipelining"
-        dlink: "./Assignments/Participation/PipelineAssessment"
-        points: 10
-        submission_types: "written"
       - dtitle: "Final Project: Project and Presentation Due"
         dlink: "Projects/Final"
         points: 100
@@ -657,6 +635,7 @@ schedule:
         dlink: "./Assignments/SingleCycle"
         points: 100
         rubricpath: "_pages/Assignments/assignment-singlecycle.md"
+        
 university:
   semester: "Spring"
   academicyear: "2026-27"
