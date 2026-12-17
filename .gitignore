@@ -15,3 +15,4 @@ setformprocessorasmtid.s
 /files/algs/*.log
 Thumbs.db
 /*.sh
+.DS_Store
