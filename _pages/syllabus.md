@@ -199,18 +199,12 @@ schedule:
       <a href="./Activities/NumberSystems">Number Systems</a>
       <br>
       Lab: Number Systems
-  
     readings:
       - rtitle: "COD Chapter 2.4, 2.9"
         rlink: false
       - rtitle: "SCRAM: The New Turing Omnibus"
         rlink: "https://www.cs.jhu.edu/~phi/csf/scram/dewdney-omnibus-scram.pdf"
     deliverables:
-      - dtitle: "Programming Assignment: Warmup Due"
-        dlink: "./Assignments/Warmup"
-        points: 10
-        submission_types: "noupload"
-
       - dtitle: "Lab: Number Systems Handed Out"
         dlink: "./Labs/NumberSystems"
         points: 100
@@ -224,6 +218,10 @@ schedule:
         dlink: "./Assignments/Participation/PreAssessment"
         points: 10
         submission_types: "written"
+      - dtitle: "Programming Assignment: Warmup Due"
+        dlink: "./Assignments/Warmup"
+        points: 10
+        submission_types: "noupload"
     readings:
       - rtitle: "COD Chapter 2.1-2.3"
         rlink: false
@@ -239,7 +237,7 @@ schedule:
         dlink: "./Activities/NumberSystems"
         points: 10
         submission_types: "written"
-  - week: "3"
+  - week: "2"
     date: "0"
     title: "From MIPS to Machine Language"
     link: "./Activities/MachineLanguage"
@@ -257,7 +255,7 @@ schedule:
         rlink: false
       - rtitle: "Hello World from Scratch on a 6502 by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=LnzuMJLZRdU&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=1"
-  - week: "3"
+  - week: "2"
     date: "1"
     title: "Lab: Introduction to MIPS Programming"
     deliverables:
@@ -265,20 +263,20 @@ schedule:
         dlink: "./Labs/MIPSIntro"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsintro.md"
-  - week: "3"
+  - week: "2"
     date: "2"
     title: "MIPS Conditionals"
     link: "./Activities/MIPSConditionals"
     readings:
       - rtitle: "COD Chapter 2.7"
         rlink: false
-  - week: "3"
+  - week: "2"
     date: "3"
     title: "MIPS Conditionals"
     readings:
       - rtitle: "How CPUs Read Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=yl8vPW5hydQ&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=2"
-  - week: "4"
+  - week: "3"
     date: "0"
     title: "Lab: Bitwise Logical Operators"
     deliverables:
@@ -290,7 +288,7 @@ schedule:
         dlink: "./Labs/BitwiseLogic"
         points: 100
         rubricpath: "_pages/Labs/lab-bitwiselogic.md"
-  - week: "4"
+  - week: "3"
     date: "1"
     title: "MIPS Iteration"
     link: "./Activities/MIPSIteration"
@@ -299,7 +297,7 @@ schedule:
         dlink: "./Assignments/Programming/NumberSystemConversion"
         points: 100
         rubricpath: "_pages/Assignments/assignment-numbersystemconversion.md"
-  - week: "4"
+  - week: "3"
     date: "2"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
@@ -308,7 +306,7 @@ schedule:
         rlink: false
       - rtitle: "Assembly Language to Machine Code by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=oO8_2JJV0B4&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=3"
-  - week: "4"
+  - week: "3"
     date: "3"
     title: "MIPS Procedures"
     link: "./Activities/MIPSProcedures"
@@ -317,7 +315,7 @@ schedule:
         dlink: "./Assignments/MIPSProgramming"
         points: 100
         rubricpath: "_pages/Assignments/assignment-mipsprogramming.md"
-  - week: "5"
+  - week: "4"
     date: "0"
     title: "Lab: Implementing if Statements in MIPS Assembly"
     deliverables:
@@ -329,7 +327,7 @@ schedule:
         dlink: "./Labs/MIPSConditionals"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsconditionals.md"
-  - week: "5"
+  - week: "4"
     date: "1"
     title: "From MIPS to Machine Language: Branches and Jumps"
     link: "./Activities/MachineLanguage"
@@ -338,7 +336,7 @@ schedule:
         dlink: "./Activities/MachineLanguage"
         points: 10
         submission_types: "written"
-  - week: "5"
+  - week: "4"
     date: "2"
     title: "The Stack"
     link: "./Activities/Stack"
@@ -347,7 +345,7 @@ schedule:
         dlink: "./Assignments/Participation/SelfAssessment"
         points: 10
         submission_types: "written"
-  - week: "5"
+  - week: "4"
     date: "3"
     title: "Data Structures"
     link: "./Activities/DataStructures"
@@ -363,7 +361,7 @@ schedule:
     readings:
       - rtitle: "Controlling an LCD Screen by Ben Eater"
         rlink: "https://www.youtube.com/watch?v=FY3zTUaykVo&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=4"
-  - week: "6"
+  - week: "5"
     date: "0"
     title: "Lab: Implementing loops in MIPS Assembly"
     deliverables:
@@ -371,7 +369,7 @@ schedule:
         dlink: "./Labs/MIPSIteration"
         points: 100
         rubricpath: "_pages/Labs/lab-mipsiteration.md"
-  - week: "6"
+  - week: "5"
     date: "1"
     title: "Data Structures"
     deliverables:
@@ -383,14 +381,14 @@ schedule:
         dlink: "./Activities/MachineLanguage"
         points: 10
         submission_types: "written"
-  - week: "6"
+  - week: "5"
     date: "2"
     title: "Computer Arithmetic: Addition and Subtraction"
     link: "./Activities/ComputerArithmeticAddSubtract"
     readings:
       - rtitle: "COD Chapter 3.1-3.2"
         rlink: false
-  - week: "6"
+  - week: "5"
     date: "3"
     title: "Recursion in MIPS"
     link: "./Activities/MIPSRecursion"
